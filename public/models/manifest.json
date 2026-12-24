@@ -105,8 +105,8 @@
   },
   "runtime": {
     "file": "reproductive.glb",
-    "bytes": 4008116,
-    "sha256": "2ad47d7713d50e60ff0a51a6bd110e4ed9750b465b77c573f5e3544b72d49750"
+    "bytes": 721000,
+    "sha256": "dec7b89c140f851253a8424a0dc0af28c79d3618ce5899119e976cd796dbd219"
   },
   "structures": [
     {
